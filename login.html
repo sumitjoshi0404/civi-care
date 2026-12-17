@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - CivicCare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="auth-container">
+    <aside class="auth-side">
+        <h2>Welcome back to CivicCare</h2>
+        <p>Log in to report issues faster and follow every complaint you have filed.</p>
+        <ul><li>Details filled in for you</li><li>See all your complaints</li><li>Track status in real time</li></ul>
+    </aside>
+    <div class="auth-main">
+        <div class="auth-box">
+            <h1>Login</h1>
+            <p class="subtitle">Login to your CivicCare account</p>
+            <form id="loginForm">
+                <label for="loginEmail">Email</label>
+                <input type="email" id="loginEmail" placeholder="Enter your email" autocomplete="email" required>
+                <label for="loginPassword">Password</label>
+                <div class="pw-wrap">
+                    <input type="password" id="loginPassword" placeholder="Enter your password" autocomplete="current-password" required>
+                    <button type="button" class="pw-toggle">Show</button>
+                </div>
+                <button type="submit">Login</button>
+                <p id="formMessage" class="msg" role="status"></p>
+            </form>
+            <p class="login-link">Don't have an account? <a href="register.html">Register here</a></p>
+            <p class="login-link"><a href="index.html">← Back to home</a></p>
+        </div>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

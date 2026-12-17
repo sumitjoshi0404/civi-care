@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report an Issue - CivicCare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">🏛️ CivicCare</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="index.html#issues">Issue Categories</a></li>
+            <li><a href="index.html#how">How It Works</a></li>
+            <li><a href="my-complaints.html">My Complaints</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-buttons">
+            <a href="track.html" class="track-btn">Track Complaint</a>
+            <a href="login.html" class="track-btn" id="authLink">Login</a>
+            <a href="report.html" class="report-btn">Report an Issue</a>
+        </div>
+        <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+    </nav>
+</header>
+
+<section class="report-section">
+    <div class="report-heading">
+        <p class="small-heading">CITIZEN SERVICES</p>
+        <h1>Report a Civic Issue</h1>
+        <p>Help us make your community cleaner and safer.</p>
+    </div>
+    <form id="complaintForm" class="complaint-form">
+        <h2>Citizen Information</h2>
+        <label for="citizenName">Full Name</label>
+        <input type="text" id="citizenName" placeholder="Enter your full name" required>
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+        <label for="mobile">Mobile Number</label>
+        <input type="tel" id="mobile" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required>
+        <hr>
+        <h2>Issue Details</h2>
+        <label for="category">Issue Category</label>
+        <select id="category" required>
+            <option value="">Select an issue</option>
+            <option>Road Damage</option><option>Streetlight Issues</option><option>Garbage Problems</option>
+            <option>Water Problems</option><option>Drainage Issues</option><option>Other Issues</option>
+        </select>
+        <label for="location">Issue Location</label>
+        <input type="text" id="location" placeholder="Street, landmark or area" required>
+        <label for="description">Problem Description</label>
+        <textarea id="description" rows="5" maxlength="500" placeholder="What is the problem and how long has it been there?" required></textarea>
+        <small class="field-hint counter" id="charCount">0 / 500</small>
+        <label for="photo">Issue Photograph (optional)</label>
+        <input type="file" id="photo" accept="image/*">
+        <img id="preview" alt="Selected photo preview">
+        <button type="submit">Submit Complaint</button>
+        <p id="formMessage" class="msg" role="status"></p>
+    </form>
+</section>
+
+<footer>
+    <h3>CivicCare</h3>
+    <p>Public Grievance and Civic Issue Reporting System</p>
+    <p class="copyright">© 2026 CivicCare. CP Project.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicCare - Public Grievance and Civic Issue Reporting System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">🏛️ CivicCare</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="index.html#issues">Issue Categories</a></li>
+            <li><a href="index.html#how">How It Works</a></li>
+            <li><a href="my-complaints.html">My Complaints</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-buttons">
+            <a href="track.html" class="track-btn">Track Complaint</a>
+            <a href="login.html" class="track-btn" id="authLink">Login</a>
+            <a href="report.html" class="report-btn">Report an Issue</a>
+        </div>
+        <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tagline">BUILDING BETTER COMMUNITIES</p>
+        <h1>Your voice can make <span>a difference.</span></h1>
+        <p>Report potholes, broken streetlights, garbage and water problems in your locality, then follow your complaint until it is resolved.</p>
+        <div class="hero-buttons">
+            <a href="report.html" class="primary-btn">Report an Issue →</a>
+            <a href="track.html" class="secondary-btn">Track a Complaint</a>
+        </div>
+    </div>
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=1000" alt="Modern city buildings">
+        <div class="float-card"><strong>CC-2026-1001</strong>Road Damage · <span>In Progress</span></div>
+    </div>
+</section>
+
+<section class="stats">
+    <div class="stat-box"><h2 id="statTotal">0</h2><p>Complaints filed</p></div>
+    <div class="stat-box"><h2 id="statResolved">0</h2><p>Complaints resolved</p></div>
+    <div class="stat-box"><h2>6</h2><p>Issue categories</p></div>
+    <div class="stat-box"><h2>24/7</h2><p>Online reporting</p></div>
+</section>
+
+<section class="about" id="about">
+    <div class="section-heading">
+        <p class="small-heading">ABOUT THE PROJECT</p>
+        <h2>Making public services easier to reach</h2>
+        <p>CivicCare lets citizens report problems in their surroundings and track each complaint from submission to resolution, without visiting an office.</p>
+    </div>
+</section>
+
+<section class="issues" id="issues">
+    <div class="section-heading">
+        <p class="small-heading">REPORT A PROBLEM</p>
+        <h2>Common civic issues</h2>
+        <p>Pick the category that matches your problem.</p>
+    </div>
+    <div class="issue-container">
+        <div class="issue-card"><div class="issue-icon">🛣️</div><h3>Road Damage</h3><p>Potholes and damaged roads.</p><a href="report.html?category=Road%20Damage">Report now →</a></div>
+        <div class="issue-card"><div class="issue-icon">💡</div><h3>Streetlight Issues</h3><p>Broken or non-working streetlights.</p><a href="report.html?category=Streetlight%20Issues">Report now →</a></div>
+        <div class="issue-card"><div class="issue-icon">🗑️</div><h3>Garbage Problems</h3><p>Garbage piling up in public places.</p><a href="report.html?category=Garbage%20Problems">Report now →</a></div>
+        <div class="issue-card"><div class="issue-icon">🚰</div><h3>Water Problems</h3><p>Leakage and water supply issues.</p><a href="report.html?category=Water%20Problems">Report now →</a></div>
+        <div class="issue-card"><div class="issue-icon">🌊</div><h3>Drainage Issues</h3><p>Blocked drains and overflow.</p><a href="report.html?category=Drainage%20Issues">Report now →</a></div>
+        <div class="issue-card"><div class="issue-icon">🏙️</div><h3>Other Issues</h3><p>Any other public infrastructure problem.</p><a href="report.html?category=Other%20Issues">Report now →</a></div>
+    </div>
+</section>
+
+<section class="how" id="how">
+    <div class="section-heading">
+        <p class="small-heading">SIMPLE PROCESS</p>
+        <h2>How it works</h2>
+    </div>
+    <div class="steps">
+        <div class="step"><span>1</span><h3>Report an issue</h3><p>Fill in the details and get a tracking ID.</p></div>
+        <div class="step"><span>2</span><h3>Complaint review</h3><p>An administrator reviews your complaint.</p></div>
+        <div class="step"><span>3</span><h3>Work in progress</h3><p>The concerned department starts the work.</p></div>
+        <div class="step"><span>4</span><h3>Issue resolved</h3><p>Check your tracking ID to see the final status.</p></div>
+    </div>
+</section>
+
+<section class="cta">
+    <h2>See a problem in your area?</h2>
+    <p>Report it in under two minutes.</p>
+    <a href="report.html" class="primary-btn">Report an Issue →</a>
+</section>
+
+<footer>
+    <h3>CivicCare</h3>
+    <p>Public Grievance and Civic Issue Reporting System</p>
+    <p><a href="login.html">Municipal office login</a></p>
+    <p class="copyright">© 2026 CivicCare. CP Project.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citizen Registration - CivicCare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="auth-container">
+    <div class="auth-box">
+        <h1>Citizen Registration</h1>
+        <p class="subtitle">Create your CivicCare account</p>
+        <form id="registerForm">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your full name" autocomplete="name" required>
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email" autocomplete="email" required>
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" autocomplete="tel" required>
+            <label for="password">Password</label>
+            <div class="pw-wrap">
+                <input type="password" id="password" placeholder="Create a password" autocomplete="new-password" required>
+                <button type="button" class="pw-toggle">Show</button>
+            </div>
+            <div class="meter"><span id="meterBar"></span></div>
+            <small class="field-hint" id="meterText">Use at least 6 characters; best is 8+ with a capital letter, a number and a symbol.</small>
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword" placeholder="Confirm your password" autocomplete="new-password" required>
+            <button type="submit">Create Account</button>
+            <p id="formMessage" class="msg" role="status"></p>
+        </form>
+        <p class="login-link">Already have an account? <a href="login.html">Login here</a></p>
+        <p class="login-link"><a href="index.html">← Back to home</a></p>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

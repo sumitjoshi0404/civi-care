@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Municipal Office - CivicCare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="admin">
+    <p><a href="index.html">← Back to home</a></p>
+    <h1>Admin Dashboard</h1>
+    <div id="dashboard" hidden>
+        <p id="summary"></p>
+        <div id="stats" class="stats-grid"></div>
+        <h2>By category</h2>
+        <div id="chart"></div>
+        <h2>Complaints</h2>
+        <label for="filter">Show</label>
+        <select id="filter"><option value="">All complaints</option></select>
+        <label for="search">Search by ID or location</label>
+        <input type="search" id="search">
+        <div id="list"></div>
+        <h2>Citizen messages</h2>
+        <div id="messages"></div>
+        <button type="button" id="signOut">Sign out</button>
+    </div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
